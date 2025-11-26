@@ -1,0 +1,36 @@
+# Created by www.gitignore.io
+# Python
+# Byte-compiled / optimized / compressed bytecode
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+# Distribution / packaging
+.ropeproject/
+*.egg
+*.whl
+# Environments
+/venv
+/env
+# Unit test lives in "tests"
+/tests/__pycache__
+/tests/*.pyc
+# Editors and IDEs
+.idea/  # Pycharm project files
+.vscode/ # VS Code project files (optional)
+# Jupyter Notebook
+.ipynb_checkpoints
+
+/.idea/inspectionProfiles/profiles_settings.xml
+/.idea/.gitignore
+/.idea/hackathon-bot.iml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/vcs.xml
