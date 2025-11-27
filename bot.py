@@ -18,19 +18,18 @@ def format_competitions_message(competitions):
         return "📭 <b>無新競賽</b>\n\n目前沒有符合條件的黑客松或編程競賽。"
 
     # 標題和日期
-    msg = f"🎯 <b>黑客松競賽更新</b>\n"
-    msg += f"⏰ 更新時間：{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n"
-    msg += f"📊 共找到 {len(competitions)} 場競賽\n"
-    msg += "─" * 30 + "\n\n"
+    msg = "<b>黑客松競賽更新</b>\n"
+    msg += f"更新時間：{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n"
+    msg += f"共找到 {len(competitions)} 場競賽\n\n"
 
     # 遍歷每場競賽
     for idx, competition in enumerate(competitions, 1):
-        msg += f"<b>{idx}. {competition['title']}</b>\n"
-        msg += f"📌 狀態：{competition['status']}\n"
-        msg += f"💰 總獎金：{competition['total_prize']}\n"
-        msg += f"🏆 最高獎金：{competition['max_prize']}\n"
-        msg += f"🔗 詳情：<a href='{competition['url']}'>點擊查看</a>\n"
-        msg += "─" * 30 + "\n"
+        msg += f"<b>#{idx} {competition['title']}</b>\n"
+        msg += f"📌 狀態：<code>{competition['status']}</code>\n"
+        msg += f"💰 總獎金：<code>{competition['total_prize']}</code>\n"
+        msg += f"🏆 最高獎金：<code>{competition['max_prize']}</code>\n"
+        msg += f"🔗 <a href='{competition['url']}'>點擊查看詳情</a>\n"
+        msg += "\n"
 
     return msg
 
